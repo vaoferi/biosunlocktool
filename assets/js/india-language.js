@@ -59,17 +59,24 @@
   text('#how-it-works .step-item:nth-child(3) span:last-child', 'Tag डालें, कोड पाएँ');
   text('#how-it-works .step-item:nth-child(4) span:last-child', 'BIOS अनलॉक करें');
   text('.buy-card h2', 'तुरंत पहुँच पाएँ');
-  text('.buy-card > p:not(.selected-plan):not(.pay-note)', 'PayPal भुगतान या Telegram bot — टूल कुछ मिनटों में डिलीवर।');
+  text('.buy-card > p:not(.selected-plan):not(.pay-note)', 'PayPal, Telegram या WhatsApp — टूल कुछ मिनटों में डिलीवर।');
   text('#selectedPlan', 'ऊपर कोई सेवा चुनें, ताकि यहाँ उसका शुल्क दिखे।');
   label('.btn-buy .buy-label', 'टूल खरीदें');
-  label('.btn-telegram', 'Telegram Bot');
+  label('.btn-telegram', 'Telegram @vaoferi');
   label('.btn-paypal', 'PayPal — जल्द उपलब्ध');
-  label('.btn-tg', '@BiosZone_bot');
-  text('#payNote', 'PayPal checkout जल्द उपलब्ध होगा — वही टूल अभी Telegram bot से मिलता है।');
+  label('.btn-tg', '@vaoferi');
+  text('#payNote', 'PayPal checkout जल्द उपलब्ध होगा — अभी Telegram या WhatsApp पर संदेश भेजें।');
   text('#guides .section-title', 'संबंधित गाइड');
   text('.guides-note', 'पूरा गाइड पढ़ने के लिए प्रश्न चुनें — nexxgsm.com knowledge base से अनुवादित और अनुकूलित।');
   text('.after-guides-cta h2', 'अपने Dell को अनलॉक करने के लिए तैयार?');
   text('.after-guides-cta > p', 'स्क्रीन कोड जाँचें, सही सेवा चुनें और बिना अनुमान के निजी सहायता पाएँ।');
+  text('.contact-card h2', 'संपर्क करें');
+  text('.contact-card > p', 'आपके Dell मॉडल या ऑर्डर के बारे में प्रश्न हैं? संदेश भेजें — हम ईमेल से उत्तर देंगे।');
+  text('.field-name', 'आपका नाम');
+  text('.field-email', 'ईमेल');
+  text('.field-message', 'संदेश');
+  text('.contact-privacy', 'यहाँ पूरा Dell System Number, Service Tag या screen code न भेजें — निजी पहचान केवल Telegram या WhatsApp पर साझा करें।');
+  label('.btn-send', 'संदेश भेजें');
   text('.site-footer p:first-child', '© 2026 BIOS ZONE by NexxGSM Service Point S.R.L. · Bucharest, Romania');
   text('.site-footer .footer-note', 'Dell BIOS पासवर्ड टूल और सेवा · BIOS ZONE, NexxGSM की सेवा है — वही टीम जो nexxgsm.com knowledge base चलाती है।');
 
