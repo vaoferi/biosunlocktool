@@ -12,9 +12,9 @@ description: Use when starting work in a new or unsynchronized repository, or wh
 Перед першою repository-scoped **write-capable** дією в кожній сесії доведи, що локальний baseline не застарілий.
 
 1. Прочитай `.vaoferi/manifest.json`; зафіксуй installed version і `source_commit`.
-2. Через доступне trusted source визнач **canonical Start Here** `main`: latest version + exact commit. Локальний manifest сам по собі не доводить latest.
+2. Через доступне trusted source визнач **canonical Start Here** `main`: latest version + exact commit. Локальний manifest сам по собі не доводить latest; cached local ref Start Here теж не є доказом.
 3. Якщо local baseline stale, виконай canonical sync `update`; не hand-edit centrally-owned files. Якщо manifest відсутній — використай canonical bootstrap path.
-4. Виконай local verify та **central drift** check. Sync/verify має лишатися fail-closed при змінених centrally-owned файлах або ownership conflict.
+4. Виконай local verify, потім окремо `python .vaoferi/verify.py check-central`: fresh `git ls-remote` refs/heads/main дає `CURRENT`/`OUTDATED`/`UNKNOWN`. Local PASS не доводить central latest. Sync/verify має лишатися fail-closed при змінених centrally-owned файлах або ownership conflict.
 5. Прочитай `PROJECT_RULES.md` і релевантні project-owned docs; central sync не має їх перезаписувати.
 6. Перший видимий repo-status дай окремо: `✅ START HERE VERIFIED — <version> @ <short SHA> · central drift: none · PROJECT_RULES: loaded`.
 
@@ -32,6 +32,25 @@ description: Use when starting work in a new or unsynchronized repository, or wh
 
 Не проси власника виконувати пошук, який можеш зробити доступними інструментами.
 
+## Code Graph Adoption
+
+Якщо репозиторій має `.codegraph/` (або власний canonical code-graph index),
+CodeGraph є першим structural/code-understanding layer, а не опцією після grep.
+Це стосується non-trivial роботи, яка змінює або review-ить code/config, робить
+architecture/runtime/data-flow claims, змінює operational documentation, що описує
+code/runtime topology, або заявляє blast radius.
+
+1. Перевір index: `codegraph status`. Якщо він відсутній або явно unhealthy —
+   спочатку віднови інтеграцію або зафіксуй конкретний BLOCKED reason.
+2. Для non-trivial задач зроби хоча б один змістовний structural query **перед**
+   широкими file-by-file пошуками, і повторний impact/blast-radius query перед
+   завершенням, коли оцінюється impact.
+3. Не відкривай CodeGraph силою для чистої prose/content задачі без structural claim.
+
+Не замінюй CodeGraph LightRAG-ом, Graphify-ом чи іншим паралельним code-graph
+workflow без explicit owner decision. Source of truth лишаються current Git code,
+tests, active Linear decisions і canonical project docs.
+
 ## Minimum Context
 
 З'ясуй настільки, наскільки це реально потрібно задачі або першому setup:
@@ -48,6 +67,10 @@ description: Use when starting work in a new or unsynchronized repository, or wh
 - unresolved decisions/conflicts.
 
 Не вигадуй значення для "повноти".
+
+## Web observability discovery — Start Here 4.0
+
+Якщо repo містить web surface (статичний HTML, WordPress/CMS, SPA, Yii/PHP, server-rendered сайт), відразу завантаж `vaoferi-observability`. Перевір наявні SDK, кожен реальний домен/hostname та його власний dashboard/account, consent/privacy, безкоштовні ліміти й runtime ingestion. Збережи проектний стан у `docs/observability/STATUS.md` або наявному project-owned еквіваленті. Не вигадуй provider account/project ID і не запускай tracking на production без дозволеного релізу. Невідоме = BLOCKED, а не PASS; не затримуй поточний P0 customer-impact hotfix.
 
 ## Existing Repository Handoff
 
@@ -67,3 +90,4 @@ A clean/new repository can skip that heavier adaptation pass when there is no pr
 - якщо `PROJECT_RULES.md` уже існує, не перезаписуй його мовчки;
 - bootstrap/update universal-owned files роби через canonical sync mechanism, коли він доступний;
 - якщо потрібна legacy-doc reconciliation, передай confirmed context у `vaoferi-project-adaptation`, а не починай cleanup навмання.
+
