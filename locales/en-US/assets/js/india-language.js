@@ -44,22 +44,28 @@
   text('.header-cta', 'अभी खरीदें', { mode: 'headerCta' });
   text('.nav-toggle', 'मेनू खोलें', { mode: 'ariaLabel' });
   text('.eyebrow', 'Dell BIOS पासवर्ड रीसेट टूल');
-  text('.title-desc', 'किसी भी Dell BIOS पासवर्ड को हटाएँ या वापस पाएँ — admin, system या HDD। कोड तुरंत पाएँ।');
+  text('.title-desc', 'अपने Dell BIOS Admin या System पासवर्ड हटाएँ या वापस पाएँ — मास्टर पासवर्ड और निर्देश ईमेल पर आते हैं।');
   text('.hero-trust', '2,500+ ग्राहकों का भरोसा · कोड तुरंत डिलीवरी');
   text('.section-title', 'उत्पाद', { mode: 'sectionTitle' });
   text('.products .product:nth-child(1) h3', 'रीसेट टूल');
-  text('.products .product:nth-child(1) p', 'Service Tag का उपयोग करके किसी भी Dell लैपटॉप के लिए BIOS पासवर्ड रीसेट कोड बनाएँ।');
+  text('.products .product:nth-child(1) p', 'अपने Dell के स्क्रीन System Number के पूरे कोड से BIOS मास्टर पासवर्ड बनाएँ — 7 अक्षर, डैश, 4-अक्षर का सफ़िक्स।');
   text('.products .product:nth-child(2) h3', 'रिमूव टूल');
   text('.products .product:nth-child(2) p', 'बिना हार्डवेयर बदले BIOS admin पासवर्ड स्थायी रूप से हटाएँ।');
   text('.products .product:nth-child(3) h3', 'रिकवरी सेवा');
   text('.products .product:nth-child(3) p', 'प्रमाणित विशेषज्ञ 24 घंटे में BIOS अनलॉक करते हैं — वारंटी-सुरक्षित सेवा।');
   text('#how-it-works .section-title', 'यह कैसे काम करता है');
-  text('#how-it-works .step-item:nth-child(1) span:last-child', 'Service Tag पाएँ');
-  text('#how-it-works .step-item:nth-child(2) span:last-child', 'टूल खरीदें');
-  text('#how-it-works .step-item:nth-child(3) span:last-child', 'Tag डालें, कोड पाएँ');
-  text('#how-it-works .step-item:nth-child(4) span:last-child', 'BIOS अनलॉक करें');
+  text('#how-it-works .step-item:nth-child(1) span:last-child', 'स्क्रीन से पूरा कोड कॉपी करें');
+  text('#how-it-works .step-item:nth-child(2) span:last-child', 'सफ़िक्स की मुफ़्त जाँच');
+  text('#how-it-works .step-item:nth-child(3) span:last-child', 'सेवा के लिए भुगतान करें');
+  text('#how-it-works .step-item:nth-child(4) span:last-child', 'पासवर्ड ईमेल पर');
   text('.buy-card h2', 'तुरंत पहुँच पाएँ');
-  text('.buy-card > p:not(.selected-plan):not(.pay-note)', 'PayPal, Telegram या WhatsApp — टूल कुछ मिनटों में डिलीवर।');
+  // buy-intro навмисно точковий: у buy-карді тепер кілька <p>, старий широкий
+  // селектор .buy-card > p:not(...) перекладав би і buy-scope/suffixes/refund.
+  text('.buy-intro', 'पहले सफ़िक्स की मुफ़्त जाँच — कोड की पुष्टि के बाद ही भुगतान करें। मास्टर पासवर्ड और निर्देश ईमेल पर आते हैं।');
+  text('.buy-scope', 'केवल Admin (Setup) और System पासवर्ड स्क्रीन के लिए — Windows साइन-इन, HDD/SSD पासवर्ड या BitLocker नहीं। Master Password Lockout रिकवरी रोक सकता है।');
+  // suffixes/buy-refund містять <a> — режим html повертає innerHTML і не руйнує посилання при toggle back.
+  text('.suffixes', 'समर्थित सफ़िक्स: <strong>8FC8</strong> · <strong>CF1B</strong> · <strong>3FE2</strong> · <strong>1B58</strong> · <strong>9ABE</strong> · <strong>E7A8</strong> — कोड साफ़ नहीं दिख रहा? <a href="https://wa.me/380976584210?text=Hi!%20I%20need%20help%20identifying%20the%20password%20screen%20on%20my%20Dell.%20I%20can%20send%20a%20photo." target="_blank" rel="noopener">WhatsApp पर अपनी स्क्रीन की फ़ोटो भेजें</a> — जाँच मुफ़्त है, किसी भुगतान से पहले। <a href="https://nexxgsm.com/blog/dell-bios-password-by-model?lang=en-US" target="_blank" rel="noopener">परीक्षित मॉडल देखें →</a>', { mode: 'html' });
+  text('.buy-refund', 'पासवर्ड काम नहीं आया? अपना ऑर्डर नंबर और स्क्रीन का विवरण भेजें — हम दोबारा जाँच कर ठीक करेंगे या <a href="https://nexxgsm.com/bios-policy?lang=en-US" target="_blank" rel="noopener">सेवा शर्तों</a> के अनुसार रिफ़ंड देंगे।', { mode: 'html' });
   text('#selectedPlan', 'ऊपर कोई सेवा चुनें, ताकि यहाँ उसका शुल्क दिखे।');
   label('.btn-buy .buy-label', 'टूल खरीदें');
   label('.btn-telegram', 'Telegram @vaoferi');

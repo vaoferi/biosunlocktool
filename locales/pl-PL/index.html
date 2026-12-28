@@ -57,7 +57,7 @@
        в усіх місцях, де URL прописаний (CSS і dynamic import сцени). Без зміни URL
        кеш НЕ інвалідовується. Страхівка: _headers у CF-репо робить ассети
        must-revalidate (浏览器 перезапитує завжди), штамп — другий шар. -->
-  <link rel="stylesheet" href="/assets/css/main.css?v=20261228a">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261228b">
   <!-- Favicon повторює нову марку монітора з кодом, а не старий замок. -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e4a8a'/%3E%3Crect x='11' y='12' width='42' height='29' rx='3' fill='none' stroke='white' stroke-width='3'/%3E%3Cpath d='M17 35h30M27 46h10M32 41v5M21 50h22' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M22 23h20M22 29h13' stroke='%235a9ff0' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
   <!-- FAQPage schema: відповідає видимим 8 гайдам-акордеонам (текст конденсований з перших двох абзаців).
@@ -204,7 +204,7 @@
         </h1>
 
         <p class="hero-sub">
-          <span class="title-desc">Usuń lub odzyskaj dowolne hasło BIOS Dell — administratora, systemowe lub HDD. Kod dostarczamy natychmiast.</span>
+          <span class="title-desc">Usuń lub odzyskaj hasło Admin lub System w BIOS-ie swojego Della — hasło główne i instrukcję wysyłamy e-mailem.</span>
           <span class="hero-models">
             <svg class="models-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1.2 5.3 4.2 4.2c.4.4.4 1 0 1.4l-4.2 4.2a1 1 0 0 1-1.4-1.4l2.5-2.5H7.5a1 1 0 0 1 0-2h6.8l-2.5-2.5a1 1 0 0 1 1.4-1.4z"/></svg>
             <span class="paren" aria-hidden="true">(</span> Latitude · Inspiron · XPS · Precision <span class="paren" aria-hidden="true">)</span>
@@ -241,7 +241,7 @@
       <a class="clay-card product reveal-on-scroll" href="#buy" data-pick="reset">
         <div class="prod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21C-2 14 4 4 12 9c8-5 14 5 12 12z"/></svg></div>
         <h3>Resetowanie hasła</h3>
-        <p>Generuj kody resetowania hasła BIOS dla dowolnego laptopa Dell na podstawie Service Tag.</p>
+        <p>Wygeneruj hasło główne BIOS Della na podstawie pełnego System Number z ekranu — 7 znaków, myślnik, 4-znakowy sufiks.</p>
         <div class="price">$28.20</div>
       </a>
       <a class="clay-card product reveal-on-scroll" href="#buy" data-pick="remove">
@@ -263,10 +263,10 @@
     <section class="steps" id="how-it-works">
       <h2 class="section-title">Jak to działa</h2>
       <div class="step-row">
-        <div class="step-item reveal-on-scroll"><span class="n">1</span><span>Odczytaj Service Tag</span></div>
-        <div class="step-item reveal-on-scroll"><span class="n">2</span><span>Kup narzędzie</span></div>
-        <div class="step-item reveal-on-scroll"><span class="n">3</span><span>Wpisz tag i odbierz kod</span></div>
-        <div class="step-item reveal-on-scroll"><span class="n">4</span><span>Odblokuj BIOS</span></div>
+        <div class="step-item reveal-on-scroll"><span class="n">1</span><span>Skopiuj pełny kod z ekranu</span></div>
+        <div class="step-item reveal-on-scroll"><span class="n">2</span><span>Darmowa weryfikacja sufiksu</span></div>
+        <div class="step-item reveal-on-scroll"><span class="n">3</span><span>Zapłać za usługę</span></div>
+        <div class="step-item reveal-on-scroll"><span class="n">4</span><span>Hasło na e-mail</span></div>
       </div>
     </section>
 
@@ -274,7 +274,8 @@
     <section class="buy-section" id="buy">
       <div class="clay-card buy-card" data-pick-target>
         <h2>Uzyskaj dostęp od razu</h2>
-        <p>Płatność PayPal, Telegram lub WhatsApp — narzędzie dostarczymy w kilka minut.</p>
+        <p class="buy-intro">Najpierw darmowa weryfikacja sufiksu — zapłać dopiero po potwierdzeniu kodu. Hasło główne i instrukcję wysyłamy e-mailem.</p>
+        <p class="buy-scope">Tylko dla ekranów haseł <strong>Admin (Setup)</strong> i <strong>System</strong> — nie dla haseł Windows, HDD/SSD ani BitLockera. Master Password Lockout może zablokować odzyskiwanie.</p>
         <p class="selected-plan" id="selectedPlan" role="status" aria-live="polite">Wybierz usługę powyżej, aby wyróżnić ją tutaj.</p>
         <div class="pay-row">
           <button class="btn-paypal" id="paypalBtn" type="button" disabled aria-describedby="payNote">
@@ -290,7 +291,9 @@
           WhatsApp
         </a>
         </div>
+                <p class="suffixes">Obsługiwane sufiksy: <strong>8FC8</strong> &middot; <strong>CF1B</strong> &middot; <strong>3FE2</strong> &middot; <strong>1B58</strong> &middot; <strong>9ABE</strong> &middot; <strong>E7A8</strong> &mdash; kod nieczytelny? <a href="https://wa.me/380976584210?text=Hi!%20I%20need%20help%20identifying%20the%20password%20screen%20on%20my%20Dell.%20I%20can%20send%20a%20photo." target="_blank" rel="noopener">wyślij zdjęcie ekranu hasła na WhatsApp</a> &mdash; weryfikacja jest darmowa i odbywa się przed każdą płatnością. <a href="https://nexxgsm.com/blog/dell-bios-password-by-model?lang=en-US" target="_blank" rel="noopener">Przeglądaj sprawdzone modele →</a></p>
         <p class="pay-note" id="payNote" role="status">Płatności PayPal będą dostępne wkrótce — napisz do nas teraz na Telegramie lub WhatsAppie.</p>
+        <p class="buy-refund">Hasło nie działa? Wyślij numer zamówienia i opis ekranu — sprawdzimy ponownie, poprawimy albo zwrócimy środki zgodnie z <a href="https://nexxgsm.com/bios-policy?lang=en-US" target="_blank" rel="noopener">warunkami usługi</a>.</p>
       </div>
     </section>
 

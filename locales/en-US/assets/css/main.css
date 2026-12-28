@@ -991,6 +991,19 @@ html[data-market="africa"] .buy-card[data-selected] {
 .btn-tg:hover { background: #005588; transform: translateY(-2px); }
 .btn-tg svg { width: 18px; height: 18px; }
 
+/* Чесні межі сервісу біля кнопок оплати (патерн nexxgsm.com: клієнт має бачити
+   межі й політику повернення ДО оплати, а не в гайдах після). */
+.buy-intro { color: var(--text-2); }
+.buy-scope, .suffixes, .buy-refund {
+  font-size: 13px; line-height: 1.6; color: var(--mute); margin: 0 0 12px;
+}
+.suffixes strong { color: var(--text-2); letter-spacing: 0.02em; }
+.suffixes a, .buy-refund a {
+  color: var(--accent); text-decoration: underline; text-underline-offset: 3px;
+}
+.suffixes a:hover, .buy-refund a:hover { color: var(--text); }
+.buy-refund { margin: 14px 0 0; }
+
 /* CONTACT FORM — ті самі glass-поверхні й токени, що й у решти сторінки */
 .contact-section { margin: 34px 0; }
 .contact-card { max-width: 640px; margin: 0 auto; }

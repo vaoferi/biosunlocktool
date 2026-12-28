@@ -59,7 +59,7 @@
        в усіх місцях, де URL прописаний (CSS і dynamic import сцени). Без зміни URL
        кеш НЕ інвалідовується. Страхівка: _headers у CF-репо робить ассети
        must-revalidate (浏览器 перезапитує завжди), штамп — другий шар. -->
-  <link rel="stylesheet" href="assets/css/main.css?v=20261228a">
+  <link rel="stylesheet" href="assets/css/main.css?v=20261228b">
   <!-- India-only English/Hindi toggle; no-op on the other market themes. -->
   <script src="assets/js/india-language.js?v=20260910k" defer></script>
   <!-- Favicon повторює нову марку монітора з кодом, а не старий замок. -->
@@ -208,7 +208,7 @@
         </h1>
 
         <p class="hero-sub">
-          <span class="title-desc">Remove or recover any Dell BIOS password — admin, system, or HDD. Instant code delivery.</span>
+          <span class="title-desc">Remove or recover your Dell BIOS Admin or System password — the master password and instructions arrive by email.</span>
           <span class="hero-models">
             <svg class="models-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1.2 5.3 4.2 4.2c.4.4.4 1 0 1.4l-4.2 4.2a1 1 0 0 1-1.4-1.4l2.5-2.5H7.5a1 1 0 0 1 0-2h6.8l-2.5-2.5a1 1 0 0 1 1.4-1.4z"/></svg>
             <span class="paren" aria-hidden="true">(</span> Latitude · Inspiron · XPS · Precision <span class="paren" aria-hidden="true">)</span>
@@ -245,7 +245,7 @@
       <a class="clay-card product reveal-on-scroll" href="#buy" data-pick="reset">
         <div class="prod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21C-2 14 4 4 12 9c8-5 14 5 12 12z"/></svg></div>
         <h3>Reset Tool</h3>
-        <p>Generate BIOS password reset codes for any Dell laptop using Service Tag.</p>
+        <p>Generate your Dell BIOS master password from the full on-screen System Number — 7 characters, dash, 4-character suffix.</p>
         <div class="price">$28.20</div>
       </a>
       <a class="clay-card product reveal-on-scroll" href="#buy" data-pick="remove">
@@ -267,10 +267,13 @@
     <section class="steps" id="how-it-works">
       <h2 class="section-title">How it works</h2>
       <div class="step-row">
-        <div class="step-item reveal-on-scroll"><span class="n">1</span><span>Get Service Tag</span></div>
-        <div class="step-item reveal-on-scroll"><span class="n">2</span><span>Purchase tool</span></div>
-        <div class="step-item reveal-on-scroll"><span class="n">3</span><span>Enter tag, get code</span></div>
-        <div class="step-item reveal-on-scroll"><span class="n">4</span><span>Unlock BIOS</span></div>
+        <!-- Кроки дзеркалять потік першоджерела (nexxgsm.com): вхідне значення —
+             ПОВНИЙ код з екрана пароля (7 символів + дефіс + 4-символьний суфікс),
+             а НЕ Service Tag з наклейки. Перевірка суфікса безкоштовна і до оплати. -->
+        <div class="step-item reveal-on-scroll"><span class="n">1</span><span>Copy the full screen code</span></div>
+        <div class="step-item reveal-on-scroll"><span class="n">2</span><span>Free suffix check</span></div>
+        <div class="step-item reveal-on-scroll"><span class="n">3</span><span>Pay for your service</span></div>
+        <div class="step-item reveal-on-scroll"><span class="n">4</span><span>Password by email</span></div>
       </div>
     </section>
 
@@ -278,7 +281,8 @@
     <section class="buy-section" id="buy">
       <div class="clay-card buy-card" data-pick-target>
         <h2>Get instant access</h2>
-        <p>PayPal, Telegram or WhatsApp — tool delivered in minutes.</p>
+        <p class="buy-intro">Free suffix check first — pay only after we confirm your code. The master password and instructions arrive by email.</p>
+        <p class="buy-scope">For <strong>Admin (Setup)</strong> and <strong>System</strong> password screens only — not Windows sign-in, HDD/SSD passwords, or BitLocker. Master Password Lockout can block recovery.</p>
         <p class="selected-plan" id="selectedPlan" role="status" aria-live="polite">Choose a service above to highlight it here.</p>
         <div class="pay-row">
           <button class="btn-paypal" id="paypalBtn" type="button" disabled aria-describedby="payNote">
@@ -294,7 +298,11 @@
             WhatsApp
           </a>
         </div>
+        <!-- Суфікси і патерн «фото екрана в WhatsApp до оплати» — з першоджерела
+             (nexxgsm.com): клієнт із нечитабельним кодом не губиться, а пише в приватний чат. -->
+        <p class="suffixes">Supported suffixes: <strong>8FC8</strong> · <strong>CF1B</strong> · <strong>3FE2</strong> · <strong>1B58</strong> · <strong>9ABE</strong> · <strong>E7A8</strong> — code unclear? <a href="https://wa.me/380976584210?text=Hi!%20I%20need%20help%20identifying%20the%20password%20screen%20on%20my%20Dell.%20I%20can%20send%20a%20photo." target="_blank" rel="noopener">send a photo of your password screen on WhatsApp</a> — the check is free, before any payment. <a href="https://nexxgsm.com/blog/dell-bios-password-by-model?lang=en-US" target="_blank" rel="noopener">Browse tested models →</a></p>
         <p class="pay-note" id="payNote" role="status">PayPal checkout is coming soon — message us on Telegram or WhatsApp right now.</p>
+        <p class="buy-refund">Password didn't work? Send your order number and what the screen shows — we recheck, fix it, or refund per the <a href="https://nexxgsm.com/bios-policy?lang=en-US" target="_blank" rel="noopener">service terms</a>.</p>
       </div>
     </section>
 
@@ -547,7 +555,7 @@
   <!-- Канонічний фон (2026-09-10): один CSS gradient працює на всіх екранах;
        wide-сцена додає поверх нього прозорий 3D-ПК, а mobile не запускає WebGL.
        Так фон не стає строкатим і не залежить від важкого шумового shader-а.
-       CSS-штамп: ?v=20261228a; сцена: ?v=20260910p; vendor three: ?v=20260909c. -->
+       CSS-штамп: ?v=20261228b; сцена: ?v=20260910p; vendor three: ?v=20260909c. -->
   <link rel="preload" as="script" media="(min-width: 701px)" href="assets/js/vendor/three.module.min.js?v=20260909c">
   <script type="module">
     if (window.matchMedia('(min-width: 701px)').matches) {
